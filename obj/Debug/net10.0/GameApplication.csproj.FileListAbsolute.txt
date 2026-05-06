@@ -1,0 +1,14 @@
+C:\Users\PRATIK\genspark\c-sharp-codes\GameApplication\bin\Debug\net10.0\GameApplication.exe
+C:\Users\PRATIK\genspark\c-sharp-codes\GameApplication\bin\Debug\net10.0\GameApplication.deps.json
+C:\Users\PRATIK\genspark\c-sharp-codes\GameApplication\bin\Debug\net10.0\GameApplication.runtimeconfig.json
+C:\Users\PRATIK\genspark\c-sharp-codes\GameApplication\bin\Debug\net10.0\GameApplication.dll
+C:\Users\PRATIK\genspark\c-sharp-codes\GameApplication\bin\Debug\net10.0\GameApplication.pdb
+C:\Users\PRATIK\genspark\c-sharp-codes\GameApplication\obj\Debug\net10.0\GameApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PRATIK\genspark\c-sharp-codes\GameApplication\obj\Debug\net10.0\GameApplication.AssemblyInfoInputs.cache
+C:\Users\PRATIK\genspark\c-sharp-codes\GameApplication\obj\Debug\net10.0\GameApplication.AssemblyInfo.cs
+C:\Users\PRATIK\genspark\c-sharp-codes\GameApplication\obj\Debug\net10.0\GameApplication.csproj.CoreCompileInputs.cache
+C:\Users\PRATIK\genspark\c-sharp-codes\GameApplication\obj\Debug\net10.0\GameApplication.dll
+C:\Users\PRATIK\genspark\c-sharp-codes\GameApplication\obj\Debug\net10.0\refint\GameApplication.dll
+C:\Users\PRATIK\genspark\c-sharp-codes\GameApplication\obj\Debug\net10.0\GameApplication.pdb
+C:\Users\PRATIK\genspark\c-sharp-codes\GameApplication\obj\Debug\net10.0\GameApplication.genruntimeconfig.cache
+C:\Users\PRATIK\genspark\c-sharp-codes\GameApplication\obj\Debug\net10.0\ref\GameApplication.dll
