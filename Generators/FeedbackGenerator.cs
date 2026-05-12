@@ -7,7 +7,6 @@ namespace GameApplication.Generators
         public static string GetFeedback(string guess, string system)
         {
             // the dictionary stores the count of characters in the string the system has chosen
-            Console.WriteLine($"Guess: {guess}, System: {system}");
             Dictionary<char, int> systemStringCharCnt = new();
             foreach (char c in system)
             {
@@ -43,7 +42,6 @@ namespace GameApplication.Generators
                     feedback[i] = 'X';
                 }
             }
-            Console.WriteLine(feedback);
             return new string(feedback);
         }
     }

@@ -1,5 +1,8 @@
 ﻿
+using GameApplication.DAL;
 using GameApplication.Engine;
+using GameApplication.Models;
+using GameApplication.Services;
 
 namespace GameApplication
 {
@@ -7,7 +10,17 @@ namespace GameApplication
     {
         static void Main(string[] args)
         {
-            Game.PlayGame();
+            AuthService authService = new();
+            User? u = authService.Authenticate();
+            if (u != null)
+            {
+                Game.PlayGame(u);
+            }
+            else
+            {
+                Console.WriteLine("Please authenticate again.");
+            }
+
         }
     }
 }

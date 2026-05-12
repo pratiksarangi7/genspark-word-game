@@ -1,6 +1,8 @@
+using GameApplication.DAL;
 using GameApplication.Exceptions;
 using GameApplication.Generators;
-using GameApplication.Providers;
+using GameApplication.Models;
+using GameApplication.Services;
 using GameApplication.Validators;
 
 namespace GameApplication.Engine
@@ -26,7 +28,7 @@ namespace GameApplication.Engine
             }
             return "";
         }
-        public static void PlayGame()
+        public static void PlayGame(User user)
         {
             int attempts;
             // previous guesses are tracked using hash set
@@ -34,6 +36,8 @@ namespace GameApplication.Engine
 
             // the while(true) enables the 'Replay' requirement
             bool guessed = false;
+            GameService gameService = new();
+            WordService wordService = new();
             while (true)
             {
                 Console.WriteLine("Start!");
@@ -42,7 +46,8 @@ namespace GameApplication.Engine
                 int lvl = Convert.ToInt16(lvlStr);
                 attempts = 0;
                 // the word provider will provide words based on selected level randomly.
-                string systemWord = new WordProvider(lvl).RandomWordProvider();
+                // string systemWord = new WordProvider(lvl).RandomWordProvider();
+                string systemWord = wordService.getRandomWord(lvl);
                 while (attempts < 6)
                 {
                     attempts++;
@@ -71,6 +76,9 @@ namespace GameApplication.Engine
                             // score being printed here: 
                             Console.WriteLine($"Your score: {10 - attempts} ");
                             string comment = GetAttemptBasedComments(attempts);
+                            Console.WriteLine($"User: {user.Id}, {user.Username}");
+                            GameRecord gameRecord = new(user.Id, lvl, systemWord, attempts, true, 10 - attempts);
+                            gameService.CreateGame(gameRecord);
                             Console.WriteLine(comment);
                             Console.ResetColor();
                             guessed = true;
